@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: third-go-app
-          image: ghcr.io/bomb0069/third-go-backstage-app:latest
+          image: ghcr.io/bomb0069/third-go-backstage-app:33bc59b43c73bcb22a63940523418df0ae176e73
           ports:
             - containerPort: 8080
           env:
